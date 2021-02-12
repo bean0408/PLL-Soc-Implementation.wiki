@@ -14,8 +14,8 @@ The following commands were run in the interactive mode:-
 
 For the synthesis run, the clock was set to 12.5MHz and the standard cell used for synthesis is sky130_fd_sc_hvl since the block is operating at 3.3V. The rest of the commands are run in successsion.
 
-`run_floorplan `
-`run_placement `
+`run_floorplan ` \
+`run_placement ` \
 `run_routing`
 
 After routing is done, the lef is extracted by using the command below:- 
