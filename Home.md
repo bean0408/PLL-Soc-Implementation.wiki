@@ -23,7 +23,7 @@ After routing is done, the lef is extracted by using the command below:-
 `magic -T sky130A.tech lef read merged.lef def read & ` \
 `lef write raven_spi.lef`
 
-[[images/raven_spi.png]]
+[[Images/raven_spi.png]]
 
 ### #LVLSHIFTER 
 The level shifter does not need to be designed from scratch since it is provided in the PDK. The LEF file can be obtained in the skywater-pdk in the cells folder of the sky130_fd_sc_hvl directory. The level shifter chosen was sky130_fd_sc_hvl__lsbufhv2lv_simple.
